@@ -1,0 +1,37 @@
+﻿@model List<Departamento>
+
+<h1>Departamentos SQL</h1>
+
+<table class="table-departamentos">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Localidad</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (Departamento dept in Model)
+        {
+            <tr>
+                <td>@dept.IdDepartamento</td>
+                <td>@dept.Nombre</td>
+                <td>@dept.Localidad</td>
+                <td>
+                    <a class="btn-edit"
+                       asp-action="Edit"
+                       asp-route-id="@dept.IdDepartamento">
+                        Edit
+                    </a>
+
+                    <a class="btn-delete"
+                       asp-action="Delete"
+                       asp-route-id="@dept.IdDepartamento">
+                        Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

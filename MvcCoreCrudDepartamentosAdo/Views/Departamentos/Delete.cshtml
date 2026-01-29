@@ -1,0 +1,11 @@
+﻿@model Departamento
+
+<h1>Eliminar Departamento</h1>
+
+<p>¿Seguro que deseas eliminar <b>@Model.Nombre</b>?</p>
+
+<form method="post">
+    <input type="hidden" asp-for="IdDepartamento" />
+    <button class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
